@@ -1,0 +1,70 @@
+<mxfile host="Electron">
+  <diagram name="Page-1" id="rNAG7N1nhX9w1Gvn5c7d">
+    <mxGraphModel dx="1189" dy="931" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="850" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="iw6NGBIV4Y1sXi74a2E5-2" parent="1" style="html=1;shadow=0;dashed=0;align=center;verticalAlign=middle;shape=mxgraph.arrows2.arrow;dy=0.5;dx=15;direction=north;notch=0;rounded=0;strokeWidth=1;fontSize=20;rotation=35;" value="" vertex="1">
+          <mxGeometry height="240" width="20" x="780" y="624" as="geometry" />
+        </mxCell>
+        <mxCell id="iw6NGBIV4Y1sXi74a2E5-3" parent="1" style="html=1;shadow=0;dashed=0;align=center;verticalAlign=middle;shape=mxgraph.arrows2.arrow;dy=0.5;dx=15;direction=north;notch=0;rounded=0;strokeWidth=1;fontSize=20;rotation=35;" value="" vertex="1">
+          <mxGeometry height="240" width="20" x="1049" y="624" as="geometry" />
+        </mxCell>
+        <mxCell id="iw6NGBIV4Y1sXi74a2E5-4" parent="1" style="html=1;shadow=0;dashed=0;align=center;verticalAlign=middle;shape=mxgraph.arrows2.arrow;dy=0.5;dx=15;direction=north;notch=0;rounded=0;strokeWidth=1;fontSize=20;rotation=90;" value="" vertex="1">
+          <mxGeometry height="681" width="20" x="839" y="299" as="geometry" />
+        </mxCell>
+        <mxCell id="iw6NGBIV4Y1sXi74a2E5-6" parent="1" style="html=1;shadow=0;dashed=0;align=center;verticalAlign=middle;shape=mxgraph.arrows2.arrow;dy=0.5;dx=15;direction=north;notch=0;rounded=0;strokeWidth=1;fontSize=20;rotation=155;" value="" vertex="1">
+          <mxGeometry height="240" width="20" x="794" y="404" as="geometry" />
+        </mxCell>
+        <mxCell id="iw6NGBIV4Y1sXi74a2E5-7" parent="1" style="html=1;shadow=0;dashed=0;align=center;verticalAlign=middle;shape=mxgraph.arrows2.arrow;dy=0.5;dx=15;direction=north;notch=0;rounded=0;strokeWidth=1;fontSize=20;rotation=155;" value="" vertex="1">
+          <mxGeometry height="246" width="20" x="1066.73" y="398.28" as="geometry" />
+        </mxCell>
+        <mxCell id="iw6NGBIV4Y1sXi74a2E5-9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;shadow=1;strokeWidth=2;fontSize=20;" value="Люди" vertex="1">
+          <mxGeometry height="40" width="150" x="650" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="iw6NGBIV4Y1sXi74a2E5-10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;shadow=1;strokeWidth=2;fontSize=20;" value="Технологии" vertex="1">
+          <mxGeometry height="46" width="150" x="950" y="364" as="geometry" />
+        </mxCell>
+        <mxCell id="iw6NGBIV4Y1sXi74a2E5-12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;shadow=1;strokeWidth=2;fontSize=20;" value="Процессы" vertex="1">
+          <mxGeometry height="40" width="150" x="560" y="845.0000000000001" as="geometry" />
+        </mxCell>
+        <mxCell id="iw6NGBIV4Y1sXi74a2E5-13" parent="1" style="rounded=1;whiteSpace=wrap;html=1;shadow=1;strokeWidth=2;fontSize=20;" value="Окружение" vertex="1">
+          <mxGeometry height="40" width="150" x="919" y="845" as="geometry" />
+        </mxCell>
+        <mxCell id="iw6NGBIV4Y1sXi74a2E5-14" parent="1" style="ellipse;whiteSpace=wrap;html=1;rounded=1;shadow=1;strokeWidth=2;fontSize=20;" value="&lt;span style=&quot;color: rgba(0, 0, 0, 0.85); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; text-align: start; white-space: pre-wrap; background-color: rgb(255, 255, 255);&quot;&gt;&lt;font style=&quot;font-size: 12px;&quot;&gt;автоматизировать всю работу таким образом, чтобы компания смогла поддержать пятикратный рост объёма данных и расширение команды.&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="120" width="249" x="1191" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="iw6NGBIV4Y1sXi74a2E5-16" parent="1" style="html=1;shadow=0;dashed=0;align=center;verticalAlign=middle;shape=mxgraph.arrows2.arrow;dy=0.5;dx=15;direction=north;notch=0;rounded=0;strokeWidth=1;fontSize=20;rotation=90;horizontal=0;labelPosition=left;verticalLabelPosition=middle;" value="&lt;font style=&quot;font-size: 12px;&quot;&gt;Недостаточно разработчиков,&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 12px;&quot;&gt;тестеров&lt;/font&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="139" width="20" x="672" y="439.5" as="geometry" />
+        </mxCell>
+        <mxCell id="iw6NGBIV4Y1sXi74a2E5-17" parent="1" style="html=1;shadow=0;dashed=0;align=center;verticalAlign=middle;shape=mxgraph.arrows2.arrow;dy=0.5;dx=15;direction=north;notch=0;rounded=0;strokeWidth=1;fontSize=20;rotation=90;horizontal=0;labelPosition=left;verticalLabelPosition=middle;" value="&lt;font style=&quot;font-size: 12px;&quot;&gt;Все в файлах&lt;/font&gt;" vertex="1">
+          <mxGeometry height="149" width="20" x="964.5" y="401.5" as="geometry" />
+        </mxCell>
+        <mxCell id="iw6NGBIV4Y1sXi74a2E5-19" parent="1" style="html=1;shadow=0;dashed=0;align=center;verticalAlign=middle;shape=mxgraph.arrows2.arrow;dy=0.5;dx=15;direction=north;notch=0;rounded=0;strokeWidth=1;fontSize=20;rotation=90;horizontal=0;labelPosition=left;verticalLabelPosition=middle;" value="&lt;font style=&quot;font-size: 12px;&quot;&gt;Ручные процесы ввода данных&lt;/font&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="110" width="19" x="625.5" y="740" as="geometry" />
+        </mxCell>
+        <mxCell id="iw6NGBIV4Y1sXi74a2E5-23" parent="1" style="html=1;shadow=0;dashed=0;align=center;verticalAlign=middle;shape=mxgraph.arrows2.arrow;dy=0.5;dx=15;direction=north;notch=0;rounded=0;strokeWidth=1;fontSize=20;rotation=90;horizontal=0;labelPosition=left;verticalLabelPosition=middle;" value="&lt;font style=&quot;font-size: 12px;&quot;&gt;Монолит - сложность&amp;nbsp;&lt;/font&gt;&lt;span style=&quot;font-size: 12px; background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;обновлений&lt;/span&gt;" vertex="1">
+          <mxGeometry height="136" width="20" x="984.5" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="iw6NGBIV4Y1sXi74a2E5-26" parent="1" style="html=1;shadow=0;dashed=0;align=center;verticalAlign=middle;shape=mxgraph.arrows2.arrow;dy=0.5;dx=15;direction=north;notch=0;rounded=0;strokeWidth=1;fontSize=20;rotation=90;horizontal=0;labelPosition=left;verticalLabelPosition=middle;" value="&lt;font style=&quot;font-size: 12px;&quot;&gt;1 Windows Server -&amp;nbsp;&lt;/font&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&lt;font style=&quot;font-size: 12px;&quot;&gt;немасштабируемо&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="110" width="20" x="970" y="655" as="geometry" />
+        </mxCell>
+        <mxCell id="iw6NGBIV4Y1sXi74a2E5-31" edge="1" parent="1" source="iw6NGBIV4Y1sXi74a2E5-26" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="iw6NGBIV4Y1sXi74a2E5-26">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="iw6NGBIV4Y1sXi74a2E5-35" parent="1" style="html=1;shadow=0;dashed=0;align=center;verticalAlign=middle;shape=mxgraph.arrows2.arrow;dy=0.5;dx=15;direction=north;notch=0;rounded=0;strokeWidth=1;fontSize=20;rotation=90;horizontal=0;labelPosition=left;verticalLabelPosition=middle;" value="&lt;font style=&quot;font-size: 12px;&quot;&gt;Несоответствие законодательству&lt;/font&gt;" vertex="1">
+          <mxGeometry height="159" width="20" x="959.5" y="455" as="geometry" />
+        </mxCell>
+        <mxCell id="iw6NGBIV4Y1sXi74a2E5-38" parent="1" style="html=1;shadow=0;dashed=0;align=center;verticalAlign=middle;shape=mxgraph.arrows2.arrow;dy=0.5;dx=15;direction=north;notch=0;rounded=0;strokeWidth=1;fontSize=20;rotation=90;horizontal=0;labelPosition=left;verticalLabelPosition=middle;" value="&lt;div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 12px;&quot;&gt;Сопротивление изменениям&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="139" width="20" x="715" y="516" as="geometry" />
+        </mxCell>
+        <mxCell id="iw6NGBIV4Y1sXi74a2E5-41" parent="1" style="html=1;shadow=0;dashed=0;align=center;verticalAlign=middle;shape=mxgraph.arrows2.arrow;dy=0.5;dx=15;direction=north;notch=0;rounded=0;strokeWidth=1;fontSize=20;rotation=90;horizontal=0;labelPosition=left;verticalLabelPosition=middle;" value="&lt;div&gt;&lt;span style=&quot;font-size: 12px;&quot;&gt;Дублирование ввода платежей (в Excel)&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="110" width="19" x="673" y="660" as="geometry" />
+        </mxCell>
+        <mxCell id="iw6NGBIV4Y1sXi74a2E5-43" parent="1" style="html=1;shadow=0;dashed=0;align=center;verticalAlign=middle;shape=mxgraph.arrows2.arrow;dy=0.5;dx=15;direction=north;notch=0;rounded=0;strokeWidth=1;fontSize=20;rotation=90;horizontal=0;labelPosition=left;verticalLabelPosition=middle;" value="&lt;font style=&quot;font-size: 12px;&quot;&gt;1 Windows Server -&amp;nbsp;&lt;/font&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&lt;font style=&quot;font-size: 12px;&quot;&gt;немасштабируемо&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="110" width="20" x="920" y="735" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
